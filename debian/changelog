@@ -1,4 +1,4 @@
-node-brace-expansion (2.0.1+~1.1.0-2+pexip24u1) pexip; urgency=medium
+node-brace-expansion (2.0.1+~1.1.0-2+pexip24u1) pexip-bookworm-nodejs22; urgency=medium
 
   * Prepare Pexip packaging
 
